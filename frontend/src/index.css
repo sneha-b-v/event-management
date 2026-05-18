@@ -1,0 +1,359 @@
+/* ── Reset & Base ─────────────────────────────────────── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* ── Layout ───────────────────────────────────────────── */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+/* ── Navbar ───────────────────────────────────────────── */
+.navbar {
+  background-color: #1a73e8;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.navbar-brand {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.navbar-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.navbar-links a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* ── Page Heading ─────────────────────────────────────── */
+.page-title {
+  font-size: 1.8rem;
+  margin-bottom: 24px;
+  color: #1a1a2e;
+  border-left: 4px solid #1a73e8;
+  padding-left: 12px;
+}
+
+/* ── Event Cards Grid ─────────────────────────────────── */
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.event-card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.event-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.event-card-body {
+  padding: 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.event-card-body h3 {
+  font-size: 1.1rem;
+  color: #1a1a2e;
+}
+
+.event-card-body p {
+  font-size: 0.88rem;
+  color: #555;
+  flex: 1;
+}
+
+.event-meta {
+  font-size: 0.82rem;
+  color: #888;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 9px 18px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn-primary {
+  background-color: #1a73e8;
+  color: #fff;
+  margin-top: 12px;
+}
+
+.btn-primary:hover {
+  background-color: #1558b0;
+}
+
+.btn-danger {
+  background-color: #e53935;
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background-color: #b71c1c;
+}
+
+/* ── Event Details Page ───────────────────────────────── */
+.event-detail-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.event-detail-card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.event-detail-card img {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+}
+
+.event-detail-info {
+  padding: 24px;
+}
+
+.event-detail-info h2 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: #1a1a2e;
+}
+
+.event-detail-info p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.detail-row {
+  display: flex;
+  gap: 30px;
+  margin-top: 12px;
+}
+
+.detail-row span {
+  font-size: 0.9rem;
+  color: #666;
+  background: #f0f2f5;
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+/* ── Registration Form ────────────────────────────────── */
+.register-form-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 28px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.register-form-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #1a1a2e;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #444;
+}
+
+.form-group input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #1a73e8;
+}
+
+.success-msg {
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 10px 16px;
+  border-radius: 5px;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+.error-msg {
+  background: #ffebee;
+  color: #c62828;
+  padding: 10px 16px;
+  border-radius: 5px;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+/* ── Registrations Table / Cards ──────────────────────── */
+.registrations-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.registrations-table th {
+  background: #1a73e8;
+  color: #fff;
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.registrations-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.registrations-table tr:last-child td {
+  border-bottom: none;
+}
+
+.registrations-table tr:hover td {
+  background: #f9f9f9;
+}
+
+/* ── Loading / Empty States ───────────────────────────── */
+.loading-text {
+  text-align: center;
+  padding: 60px 0;
+  color: #888;
+  font-size: 1rem;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #aaa;
+}
+
+.empty-state p {
+  font-size: 1rem;
+  margin-top: 8px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #1a73e8;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* ── Responsive ───────────────────────────────────────── */
+@media (max-width: 600px) {
+  .events-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-row {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .registrations-table thead {
+    display: none;
+  }
+
+  .registrations-table,
+  .registrations-table tbody,
+  .registrations-table tr,
+  .registrations-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .registrations-table tr {
+    margin-bottom: 16px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    padding: 12px;
+  }
+
+  .registrations-table td {
+    border: none;
+    padding: 4px 0;
+  }
+
+  .registrations-table td::before {
+    content: attr(data-label) ": ";
+    font-weight: 700;
+    color: #333;
+  }
+}
